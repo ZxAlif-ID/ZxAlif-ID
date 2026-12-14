@@ -1,10 +1,12 @@
-<!-- ZxAlif-ID · Neo-Swiss Engineering Profile · Adaptive Dark/Light & Responsive -->
+<!-- ZxAlif-ID · Voyager-1 Orbital Cabin Profile · Adaptive Dark/Light & Responsive -->
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img alt="ZxAlif-ID — Android Kernel, Adreno GPU Userspace & Security Tooling" src="assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-cabin-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/hero-cabin-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-cabin-desktop-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-cabin-desktop-light.svg" />
+    <img alt="ZxAlif-ID — Android Kernel, Adreno GPU Userspace & Security Tooling" src="assets/hero-cabin-desktop-dark.svg" width="100%" />
   </picture>
 </p>
 
@@ -41,31 +43,14 @@
   </a>
 </p>
 
-## Focus & Architecture
-
-| Domain | Engineering Scope & Core Stack |
-|---|---|
-| **Kernel & Root** | ACK 6.1 GKI customization for POCO F6 (`peridot`), KernelSU Next, SUSFS, and AutoFDO · `C` `Shell` `Linux` |
-| **Mobile GPU Userspace** | Hardware Adreno 735 rendering & Vulkan compute inside Ubuntu `proot` · `Mesa Turnip` `KGSL` `Vulkan` `aarch64` |
-| **Android Applications** | Material 3 media playback, `zstd`/`7z`/`zip` archives, and 4-tier backup tooling · `Kotlin` `Compose` `Media3` |
-| **Security & Tooling** | Static security auditing, prompt-injection scanning, sysfs tooling, and automation · `Python` `Git` `SSH Signing` |
-
-## Engineering Standards
-
-- **Unified Governance:** Community health templates, issue forms, and reusable GitHub Actions workflows live centrally in [`ZxAlif-ID/.github`](https://github.com/ZxAlif-ID/.github).
-- **Versioning & Release Discipline:** Applications and tools follow SemVer 2.0.0 with Keep a Changelog 1.1.0; kernel and configuration lines track deterministic CalVer tags.
-- **Cryptographic Provenance:** Repository commits and release tags across active projects are SSH-signed and verified.
-
-## Contribution Activity
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZxAlif-ID/ZxAlif-ID/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZxAlif-ID/ZxAlif-ID/output/github-snake.svg" />
-    <img alt="Contribution activity snake visualization" src="https://raw.githubusercontent.com/ZxAlif-ID/ZxAlif-ID/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/space-footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/space-footer-light.svg" />
+    <img alt="Deep Space Cabin — Golden Record" src="assets/space-footer-dark.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <sub>Indonesia · <a href="https://github.com/ZxAlif-ID?tab=repositories">Repositories</a> · <a href="https://github.com/ZxAlif-ID/.github">Community Standards</a></sub>
+  <sub>Indonesia · <a href="https://github.com/ZxAlif-ID?tab=repositories">Repositories</a> · <a href="https://github.com/ZxAlif-ID/.github">Community Standards</a><br />Official Reverse: 1999 artwork © Bluepoch (non-commercial profile use)</sub>
 </p>

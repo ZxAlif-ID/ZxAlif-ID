@@ -7,6 +7,17 @@ and this project adheres to [Calendar Versioning (CalVer)](https://calver.org/) 
 
 ## [Unreleased]
 
+## [2026.12.1] - 2026-12-14
+
+### Changed
+- Upgraded profile to the Voyager-1 Orbital Cabin & Starlit Observatory theme with responsive desktop/mobile hero SVGs (`assets/hero-cabin-*-{dark,light}.svg`) featuring embedded official Reverse: 1999 Voyager artwork, twinkling starfield, and Golden Record orbital rings.
+- Upgraded `Selected Work` Bento cards (`assets/card-*-{dark,light}.svg`) to Cosmic Observatory styling with micro-stars, orbital arcs, and accessible high-contrast palettes.
+- Streamlined `README.md` to showcase only the adaptive Voyager hero, 4 `Selected Work` cards, animated Golden Record footer strip (`assets/space-footer-{dark,light}.svg`), and Bluepoch attribution.
+
+### Removed
+- Removed `Focus & Architecture`, `Engineering Standards`, and `Contribution Activity` sections from `README.md`.
+- Removed obsolete `assets/hero-dark.svg`, `assets/hero-light.svg`, and `.github/workflows/snake.yml`.
+
 ## [2026.12.0] - 2026-12-14
 
 ### Changed
