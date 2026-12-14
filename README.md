@@ -52,5 +52,5 @@
 </p>
 
 <p align="center">
-  <sub>Indonesia · <a href="https://github.com/ZxAlif-ID?tab=repositories">Repositories</a> · <a href="https://github.com/ZxAlif-ID/.github">Community Standards</a><br />Official Reverse: 1999 artwork © Bluepoch (non-commercial profile use)</sub>
+  <sub>Indonesia · <a href="https://github.com/ZxAlif-ID?tab=repositories">Repositories</a> · <a href="https://github.com/ZxAlif-ID/.github">Community Standards</a><br />Cabin art © Bluepoch (non-commercial) · <a href="https://www.pixiv.net/en/artworks/114117375">Avatar art by ごとう (Pixiv)</a></sub>
 </p>

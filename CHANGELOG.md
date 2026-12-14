@@ -7,6 +7,9 @@ and this project adheres to [Calendar Versioning (CalVer)](https://calver.org/) 
 
 ## [Unreleased]
 
+### Changed
+- Added Pixiv illustration credit hyperlink (`https://www.pixiv.net/en/artworks/114117375`) to the profile `README.md` footer alongside the Bluepoch attribution.
+
 ## [2026.12.1] - 2026-12-14
 
 ### Changed
