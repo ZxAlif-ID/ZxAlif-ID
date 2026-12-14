@@ -1,0 +1,25 @@
+# Secrets & Credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+auth.json
+credentials.json
+secrets.json
+
+# OS / IDE Junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/sftp.json
+*.log
+
+# Python / Preview Cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
